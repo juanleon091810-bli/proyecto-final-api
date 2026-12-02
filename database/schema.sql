@@ -22,3 +22,5 @@ CREATE TABLE IF NOT EXISTS tareas (
   creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
 );
+
+update usuarios set rol = 'admin' where email = 'admin@proyecto_final.com';
